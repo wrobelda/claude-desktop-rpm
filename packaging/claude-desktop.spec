@@ -176,6 +176,9 @@ chmod 0755 %{buildroot}/usr/lib/claude-desktop/chrome-sandbox
 /usr/share/icons/hicolor
 
 %changelog
+* Wed Dec 09 2026 jeroen <jeroen@hierynomus.com> - 18.57950.1-0
+- Update to upstream 18.57950.1
+
 * Sat Dec 05 2026 jeroen <jeroen@hierynomus.com> - 18.35363.2-0
 - Update to upstream 18.35363.2
 
