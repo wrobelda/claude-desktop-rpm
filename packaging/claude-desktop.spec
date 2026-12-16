@@ -14,8 +14,8 @@
 # (dists/stable/main/binary-<arch>/Packages, field "SHA256:"). Bumped in
 # lockstep with Version by scripts/bump-version.sh. Verified in %%prep so a
 # changed-out-from-under-us payload fails the build instead of shipping.
-%global deb_sha256_amd64 8b615bee7356063648abccaf8e8213bfd0bea095f57fb25415d0ab207a333ae3
-%global deb_sha256_arm64 7bf6ae490c122f41d1ee5a7af7d4c035e87c44eebe346baab8e19bc2153194c0
+%global deb_sha256_amd64 ee0369ee509df6869a6181ea3cf25d0815a8fb802899ab5951b262e468f5b011
+%global deb_sha256_arm64 a86f623df99609d518b9bb9faa5b306c3af6e7f6aaf6708650a7d3ce5b52224b
 
 # Debian and Node.js names of the architecture being built.
 %ifarch x86_64
@@ -36,7 +36,7 @@
 %global __requires_exclude ^(libffmpeg\\.so|libEGL\\.so|libGLESv2\\.so|libvk_swiftshader\\.so|libvulkan\\.so).*$
 
 Name:           claude-desktop
-Version:        19.9903.1
+Version:        19.28495.1
 # OBS supplies the real release (lp160.N.M); 0 is the openSUSE convention.
 Release:        0
 Summary:        Desktop application for Claude (Chat, Cowork, Code)
