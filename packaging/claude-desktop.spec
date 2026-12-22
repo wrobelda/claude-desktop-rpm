@@ -14,8 +14,8 @@
 # (dists/stable/main/binary-<arch>/Packages, field "SHA256:"). Bumped in
 # lockstep with Version by scripts/bump-version.sh. Verified in %%prep so a
 # changed-out-from-under-us payload fails the build instead of shipping.
-%global deb_sha256_amd64 e16e367db914e2976f631c686d8faeb0572fc1f78382d10f33526883730c6dba
-%global deb_sha256_arm64 6bc863db5da0664feb3811e27d04a9afe6ae617d3ed7516b092d773bc7d44ac7
+%global deb_sha256_amd64 6e21df9869669ed53585bf2c6d16e8b8d8f07a5eb26d259f2bd3b2490fe887b0
+%global deb_sha256_arm64 1d48503d285e4327775e5caf5b402f8f0fa7137ecf260ba12174ad8628b86427
 
 # Debian and Node.js names of the architecture being built.
 %ifarch x86_64
@@ -36,7 +36,7 @@
 %global __requires_exclude ^(libffmpeg\\.so|libEGL\\.so|libGLESv2\\.so|libvk_swiftshader\\.so|libvulkan\\.so).*$
 
 Name:           claude-desktop
-Version:        19.39161.7
+Version:        19.56994.1
 # OBS supplies the real release (lp160.N.M); 0 is the openSUSE convention.
 Release:        0
 Summary:        Desktop application for Claude (Chat, Cowork, Code)
@@ -176,6 +176,9 @@ chmod 0755 %{buildroot}/usr/lib/claude-desktop/chrome-sandbox
 /usr/share/icons/hicolor
 
 %changelog
+* Tue Dec 22 2026 jeroen <jeroen@hierynomus.com> - 19.56994.1-0
+- Update to upstream 19.56994.1
+
 * Mon Dec 21 2026 jeroen <jeroen@hierynomus.com> - 19.39161.7-0
 - Update to upstream 19.39161.7
 
